@@ -99,9 +99,9 @@ one.
 - [Rakuten](https://webservice.rakuten.co.jp/) - Japanese marketplace, free API with registration.
 - [AliExpress Open Platform](https://openservice.aliexpress.com/) - Affiliate and dropshipping APIs.
 - [Noon API (Happy Endpoint)](https://github.com/happyendpointhq/noon-api) - Noon offers no public product API for shoppers. Prices, every seller competing for the Buy Box, offers and reviews for the UAE, Saudi Arabia and Egypt. Runnable examples in the repo.
-- [Amazon Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) - Third-party, not affiliated with Amazon. Search, product details, every seller's offer, reviews and best sellers for 23 marketplaces, read from live pages. No Associates account; free plan of 100 requests a month on RapidAPI. [Tutorials](https://apiwren.github.io/api-guides/amazon-data-api.html).
-- [eBay Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) - Third-party, not affiliated with eBay. Search, item details, UPC/ISBN/EAN lookup and seller data on 14 eBay sites without an eBay developer account. Free plan of 50 requests a month on RapidAPI. [Tutorials](https://apiwren.github.io/api-guides/ebay-data-api.html).
-- [Etsy Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) - Third-party, not affiliated with Etsy. Search, listings, shops and reviews as JSON without the Etsy app approval step. Free plan of 50 requests a month on RapidAPI. [Tutorials](https://apiwren.github.io/api-guides/etsy-data-api.html).
+- [Amazon Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) - Third-party, not affiliated with Amazon. Search, product details, every seller's offer, reviews and best sellers for 23 marketplaces, read from live pages. No Associates account; free Basic plan on RapidAPI (20 requests a month, hard limit). [Tutorials](https://apiwren.github.io/api-guides/amazon-data-api.html).
+- [eBay Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/ebay-data-api-search-item-details-seller) - Third-party, not affiliated with eBay. Search, item details, UPC/ISBN/EAN lookup and seller data on 14 eBay sites without an eBay developer account. Free Basic plan on RapidAPI (20 requests a month, hard limit). [Tutorials](https://apiwren.github.io/api-guides/ebay-data-api.html).
+- [Etsy Data API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/etsy-data-api-search-listings-shops-reviews) - Third-party, not affiliated with Etsy. Search, listings, shops and reviews as JSON without the Etsy app approval step. Free Basic plan on RapidAPI (20 requests a month, hard limit). [Tutorials](https://apiwren.github.io/api-guides/etsy-data-api.html).
 
 ---
 
@@ -118,7 +118,7 @@ Free with the platform, for reading and writing your own store.
 - [Squarespace Commerce APIs](https://developers.squarespace.com/commerce-apis) - Limited but functional.
 - [Medusa](https://docs.medusajs.com/) - Open source headless commerce, self-hosted, no vendor gatekeeping.
 - [Saleor](https://docs.saleor.io/) - Open source GraphQL-first commerce platform.
-- [Shopify Stores API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) - Not a store-management API: a third-party database of about 3.5 million other merchants' Shopify stores, searchable by country, niche, installed app, theme and revenue band. Not affiliated with Shopify. Free plan of 50 requests a month on RapidAPI. [Tutorials](https://apiwren.github.io/api-guides/shopify-stores-api.html).
+- [Shopify Stores API (apiwren)](https://rapidapi.com/apiwren-apiwren-default/api/shopify-stores-api-search-apps-leads-contacts) - Not a store-management API: a third-party database of about 3.5 million other merchants' Shopify stores, searchable by country, niche, installed app, theme and revenue band. Not affiliated with Shopify. Free Basic plan on RapidAPI (20 requests a month, hard limit). [Tutorials](https://apiwren.github.io/api-guides/shopify-stores-api.html).
 
 ---
 
